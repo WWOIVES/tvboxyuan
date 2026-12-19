@@ -127,17 +127,19 @@
             "filterable": 1,
             "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cDovL3R2cGFucGFuLnNpdGUiLAogICAgImh0dHA6Ly9mZWltby5mdW4iLAogICAgImh0dHA6Ly94aWFvY2dlZ2Uuc2hvcCIsCiAgICAiaHR0cHM6Ly93d3cubW1wYW5wYW4uc2l0ZSIsCiAgICAiaHR0cDovL3d3dy54aWFvY2dlZ2Uuc2hvcCIKICBdLAogICJ1cmxfa2V5IjogIkR1b3BhbjQiCn0="
         },
-        {
-           "key": "csp_Wogg",
-"name": "🧸玩偶┃高峰不卡*网盘4K",
-"type": 3,
-"api": "csp_NewWoggGuard",
-"searchable": 1,
-"quickSearch": 1,
-"filterable": 1,
-"changeable": 0,
-"timeout": 30,
-"jar": "https://raw.githubusercontent.com/WWOIVES/tvboxyuan/main/2cac0c9dbee836c3795d3477e5c93871.jar;md5;d79504cd4b2635d2c23ad791ed00d54e" },
+              {
+            "key": "csp_Wogg",
+            "name": "🧸玩偶┃高峰不卡*网盘4K",
+            "type": 3,
+            "api": "csp_NewWoggGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "timeout": 30,
+            "jar": "https://raw.githubusercontent.com/WWOIVES/tvboxyuan/main/2cac0c9dbee836c3795d3477e5c93871.jar;md5;d79504cd4b2635d2c23ad791ed00d54e",
+            "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3d3dy53b2dnLm5ldCIKICBdLAogICJ0b2tlbiI6ICIiLAogICJ1Y0Nvb2tpZSI6ICIiLAogICJxdWFya0Nvb2tpZSI6ICIiCn0="
+        },
         {
             "key": "天天",
             "name": "🚀秒播┃高清影视",
